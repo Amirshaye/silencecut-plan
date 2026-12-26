@@ -1,0 +1,3 @@
+[silencedetect @ example] silence_start: 1
+[silencedetect @ example] silence_end: 2.5 | silence_duration: 1.5
+[silencedetect @ example] silence_start: 4
